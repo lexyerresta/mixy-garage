@@ -286,7 +286,7 @@ const ThreeDCardShowcase = ({ featuredCards }: { featuredCards: Product[] }) => 
                 transform: "rotateY(180deg)"
               } as React.CSSProperties}
             >
-              <img src="/items/card_back.png" alt="Card Back" className="w-full h-full object-cover" />
+              <img src="/items/card_back.webp" alt="Card Back" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-vault-accent/10 mix-blend-overlay" />
             </div>
           </motion.div>
